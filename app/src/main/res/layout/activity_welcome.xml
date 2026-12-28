@@ -1,0 +1,69 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#F7F8FC">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AdMove"
+        android:textSize="44sp"
+        android:textStyle="bold"
+        android:textColor="#2457D6"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SMART DIGITAL ADVERTISEMENT MANAGEMENT"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to AdMove!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#17213A"
+        android:gravity="center"
+        android:layout_marginTop="85dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create, manage and discover digital advertisements with one smart platform."
+        android:textSize="16sp"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:layout_marginTop="18dp"/>
+
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="GET STARTED"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#2457D6"
+        android:layout_marginTop="65dp"/>
+
+    <Button
+        android:id="@+id/btnWelcomeLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="LOGIN"
+        android:textColor="#2457D6"
+        android:textStyle="bold"
+        android:backgroundTint="#E5EBFF"
+        android:layout_marginTop="15dp"/>
+
+</LinearLayout>
